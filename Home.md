@@ -1,4 +1,4 @@
-Welcome to the Clock-With-Weather-Conky wiki!
+# Welcome to the Clock-With-Weather-Conky wiki!
 
 ## Installation
 
