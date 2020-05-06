@@ -1,32 +1,5 @@
 Welcome to the Clock-With-Weather-Conky wiki!
 
-## Table of Contents
-
-* [Installation](#installation)
-   * [1. Install conky and other dependencies](#1-install-conky-and-other-dependencies)
-      * [On Debian based systems](#on-debian-based-systems)
-      * [On CentOS](#on-centos)
-      * [On ArchLinux](#on-archlinux)
-      * [On SuseLinux](#on-suselinux)
-      * [On Mac](#on-mac)
-   * [2. Clone repository](#2-clone-repository)
-   * [3. Install font](#3-install-font)
-* [First setup](#first-setup)
-   * [1. Get the OpenWeatherMap API key](#1-get-the-openweathermap-api-key)
-   * [2. Change your location](#2-change-your-location)
-* [Start / stop the widget](#start--stop-the-widget)
-   * [1. Start the widget](#1-start-the-widget)
-   * [2. Stop the widget](#2-stop-the-widget)
-* [Configuration](#configuration)
-   * [Window settings](#window-settings)
-   * [Theme settings](#theme-settings)
-      * [Appearance](#appearance)
-      * [Weather](#weather)
-* [Convert weather icons to dark](#convert-weather-icons-to-dark)
-   * [Install imagemagic](#install-imagemagic)
-   * [Run the command](#run-the-command)
-
-
 ## Installation
 
 ### 1. Install conky and other dependencies
@@ -41,7 +14,7 @@ conky --version
 
 [Back to top](#table-of-contents)
 
-#### On CentOS
+#### On Fedora
 
 ```bash
 sudo yum install -y epel-release
