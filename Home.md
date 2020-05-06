@@ -12,7 +12,7 @@ sudo apt install conky-all curl git
 conky --version
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### On Fedora
 
@@ -21,7 +21,7 @@ sudo yum install -y epel-release
 sudo yum install -y conky curl git
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### On ArchLinux
 
@@ -29,7 +29,7 @@ sudo yum install -y conky curl git
 sudo pacman -Sy --noconfirm conky curl git
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### On SuseLinux
 
@@ -37,13 +37,13 @@ sudo pacman -Sy --noconfirm conky curl git
 sudo zypper -n in conky curl git
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### On Mac
 
 You can find the installation steps on [this page](https://github.com/Conky-for-macOS/conky-for-macOS/wiki/How-to-install).
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ### 2. Clone repository
 
@@ -51,7 +51,7 @@ You can find the installation steps on [this page](https://github.com/Conky-for-
 git clone https://github.com/takattila/Clock-With-Weather-Conky.git ~/.conky/Clock-With-Weather-Conky
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ### 3. Install font
 
@@ -63,7 +63,7 @@ you can install it as the followings:
   ls ~/.local/share/fonts
   ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ## First setup
 
@@ -72,7 +72,7 @@ you can install it as the followings:
 - Go to the [openweathermap.org/users/sign_up](https://home.openweathermap.org/users/sign_up) page and create your account.
 - After the registration, you should receive your API key **via e-mail**.
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ### 2. Change your location
 
@@ -89,7 +89,7 @@ you can install it as the followings:
 
 - **More info** can be found under: [Theme settings / Weather](#weather) section.
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ## Start / stop the widget
 
@@ -99,7 +99,7 @@ you can install it as the followings:
 bash ~/.conky/Clock-With-Weather-Conky/scripts/start.sh <YOUR-API-KEY>
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ### 2. Stop the widget
 
@@ -107,7 +107,7 @@ bash ~/.conky/Clock-With-Weather-Conky/scripts/start.sh <YOUR-API-KEY>
 bash ~/.conky/Clock-With-Weather-Conky/scripts/stop.sh
 ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ## Configuration
 
@@ -148,7 +148,7 @@ By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
 
 - You can **define your own location** as well, by editing the default weather settings file: [themes/weather/default/weather.lua](./themes/weather/default/weather.lua).
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### System
 
@@ -160,7 +160,7 @@ By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
   },
   ```
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ## Convert weather icons to dark
 
@@ -171,7 +171,7 @@ After that, you can convert these icons to dark by `imagemagic` tool.
 
 You can download binaries from [here](https://www.imagemagick.org/script/download.php#unix).
 
-[Back to top](#table-of-contents)
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 ### Run the command
 
@@ -194,6 +194,4 @@ for f in $(ls $light_dir) ; do
 done
 ```
 
-[Back to top](#table-of-contents)
-
-
+[Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
