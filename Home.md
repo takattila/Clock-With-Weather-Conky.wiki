@@ -26,7 +26,19 @@ sudo yum install -y conky curl git
 #### On ArchLinux
 
 ```bash
-sudo pacman -Sy --noconfirm conky curl git
+sudo pacman -Sy --noconfirm tolua++ git
+git clone https://aur.archlinux.org/conky-lua.git
+
+cd conky-lua
+makepkg -si --noconfirm PKGBUILD
+cd -
+rm -rf conky-lua
+```
+
+#### On Manjaro
+
+```bash
+sudo pacman -Sy --noconfirm conky-lua git
 ```
 
 [Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
