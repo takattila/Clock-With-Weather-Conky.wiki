@@ -88,7 +88,7 @@ you can install it as the followings:
 
 ### 2. Change your location
 
-- First, you should **change your language and location** in the default weather settings file: [https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua](./https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
+- First, you should **change your language and location** in the default weather settings file: [https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
 
   ```
   city = "Budapest",    # Which city's data do you want to be displayed?
@@ -125,7 +125,7 @@ bash ~/.conky/Clock-With-Weather-Conky/scripts/stop.sh
 
 ### Window settings
 
-By editing the [app.cfg]((https://github.com/takattila/Clock-With-Weather-Conky/blob/master/app.cfg), you can modify the widget's window settings:
+By editing the [app.cfg](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/app.cfg), you can modify the widget's window settings:
 
 - Size: `minimum_width, minimum_height`
 - Background: `background`
@@ -158,7 +158,7 @@ By editing the [app.cfg]((https://github.com/takattila/Clock-With-Weather-Conky/
   },
   ```
 
-- You can **define your own location** as well, by editing the default weather settings file: [https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua](./https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
+- You can **define your own location** as well, by editing the default weather settings file: [weather.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
 
 [Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
