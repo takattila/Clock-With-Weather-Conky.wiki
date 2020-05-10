@@ -88,7 +88,7 @@ you can install it as the followings:
 
 ### 2. Change your location
 
-- First, you should **change your language and location** in the default weather settings file: [themes/weather/default/weather.lua](./themes/weather/default/weather.lua).
+- First, you should **change your language and location** in the default weather settings file: [https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua](./https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
 
   ```
   city = "Budapest",    # Which city's data do you want to be displayed?
@@ -97,7 +97,7 @@ you can install it as the followings:
   units = "metric",     # Units: metric, imperial.
   ```
 
-- You can also choose a **pre-defined** location, which can be found [here](./themes/weather).
+- You can also choose a **pre-defined** location, which can be found [here](https://github.com/takattila/Clock-With-Weather-Conky/tree/master/themes/weather).
 
 - **More info** can be found under: [Theme settings / Weather](#weather) section.
 
@@ -125,7 +125,7 @@ bash ~/.conky/Clock-With-Weather-Conky/scripts/stop.sh
 
 ### Window settings
 
-By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
+By editing the [app.cfg]((https://github.com/takattila/Clock-With-Weather-Conky/blob/master/app.cfg), you can modify the widget's window settings:
 
 - Size: `minimum_width, minimum_height`
 - Background: `background`
@@ -134,11 +134,11 @@ By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
 
 ### Theme settings
 
-- You can easily modify the theme of the widget, by editing the [theme.lua](theme.lua).
+- You can easily modify the theme of the widget, by editing the [theme.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/theme.lua).
 
 #### Appearance
 
-- Edit the `appearance.name` section in the [theme.lua](theme.lua):
+- Edit the `appearance.name` section in the [theme.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/theme.lua):
 
   ```lua
   appearance = { 
@@ -146,11 +146,11 @@ By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
   },
   ```
 
-- The available themes are listed [here](./themes/appearance).
+- The available themes are listed [here](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/appearance/).
 
 #### Weather
 
-- Some weather locations are already defined [here](./themes/weather), if you want to use one of them, then simply edit the `weather.name` section in the [theme.lua](theme.lua):
+- Some weather locations are already defined [here](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/), if you want to use one of them, then simply edit the `weather.name` section in the [theme.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/theme.lua):
 
   ```lua
   weather = {
@@ -158,13 +158,13 @@ By editing the [app.cfg](app.cfg), you can modify the widget's window settings:
   },
   ```
 
-- You can **define your own location** as well, by editing the default weather settings file: [themes/weather/default/weather.lua](./themes/weather/default/weather.lua).
+- You can **define your own location** as well, by editing the default weather settings file: [https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua](./https://github.com/takattila/Clock-With-Weather-Conky/blob/master/themes/weather/default/weather.lua).
 
 [Back to top](#welcome-to-the-clock-with-weather-conky-wiki)
 
 #### System
 
-- Set the `hour_format_12` variable to `true` in the [theme.lua](theme.lua) if you want to use **12-hour formatted** clock (AM / PM):
+- Set the `hour_format_12` variable to `true` in the [theme.lua](https://github.com/takattila/Clock-With-Weather-Conky/blob/master/theme.lua) if you want to use **12-hour formatted** clock (AM / PM):
 
   ```lua
   system = {
