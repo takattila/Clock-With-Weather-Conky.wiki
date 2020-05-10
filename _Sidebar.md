@@ -3,6 +3,7 @@
       * [On Debian based systems](#on-debian-based-systems)
       * [On Fedora](#on-fedora)
       * [On ArchLinux](#on-archlinux)
+      * [On Manjaro](#on-manjaro)
       * [On SuseLinux](#on-suselinux)
       * [On Mac](#on-mac)
    * [2. Clone repository](#2-clone-repository)
